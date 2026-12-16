@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import "./tufte.css";
 import Image from "next/image";
 import Link from "next/link";
 import { urls } from "./data";
@@ -26,8 +25,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="antialiased">
-        <main className="p-8 gap-8 flex">
-          <div className="flex flex-col gap-4">
+        <main className="mx-auto flex max-w-[1400px] flex-col gap-8 p-4 md:flex-row md:p-8">
+          <div className="flex shrink-0 flex-col gap-4 md:w-[200px]">
             <Link href="/">
               <Image
                 src="/img/me.jpeg"
@@ -60,7 +59,7 @@ export default function RootLayout({
               </div>
             </div>
           </div>
-          <div className="w-full">{children}</div>
+          <div className="min-w-0 flex-1">{children}</div>
         </main>
       </body>
     </html>

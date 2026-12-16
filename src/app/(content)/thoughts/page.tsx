@@ -8,11 +8,11 @@ export default async function Thoughts() {
   return (
     <section>
       {allThoughts.map((post) => (
-        <div key={post.slug} className="flex gap-2 items-center">
+        <div key={post.slug} className="flex flex-wrap items-baseline gap-x-2">
           <Link href={`/thoughts/${post.slug}`}>
             <h3>{post.title}</h3>
           </Link>
-          <h3 className="text-sm">{post.date}</h3>
+          <span className="text-sm whitespace-nowrap">{post.date}</span>
         </div>
       ))}
     </section>
