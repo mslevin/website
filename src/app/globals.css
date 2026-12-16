@@ -1,35 +1,32 @@
 @import "tailwindcss";
+@import "./tufte.css" layer(base);
 
 :root {
-  --background: #ffedbf;
-  --foreground: #171717;
+  --background: #fffff8;
+  --foreground: #111;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-mono: Consolas, "Liberation Mono", Menlo, Courier, monospace;
 }
 
-/* @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  body {
+    background: var(--background);
+    color: var(--foreground);
   }
-} */
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+  a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.1em;
+    text-decoration-thickness: 0.05em;
+  }
 
-a {
-  text-decoration: underline;
-  color: #3b82f6;
-}
-
-a:hover {
-  color: #1e40af;
+  a:hover {
+    color: #1e40af;
+  }
 }

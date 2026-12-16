@@ -1,6 +1,4 @@
 /* eslint-disable react/no-unescaped-entities */
-import Link from "next/link";
-import Image from "next/image";
 
 export default async function Cars() {
   return (
@@ -24,14 +22,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">2022 BMW X5 45e</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -40,14 +30,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">2001 BMW 325i/330i</h3>
           <p className="!mt-1">2025</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -56,14 +38,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">2013 VW Golf</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -72,14 +46,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">2022 BMW M340i</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -88,14 +54,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">2001 Suburban 2500</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -104,14 +62,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">1993 BMW 318Ti</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -120,14 +70,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">1995 BMW M3</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -136,14 +78,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">1998 BMW 328i</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -152,14 +86,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">2003 Chevrolet Yukon XL</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -168,14 +94,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">2003 BMW 325i Touring</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -184,14 +102,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">2001 BMW 740iL</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -200,14 +110,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">1993 BMW 325i</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -216,14 +118,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">1985 Ford Bronco</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -232,14 +126,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">1993 Jeep Grand Cherokee</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -248,14 +134,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">2001 BMW 325i Touring</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -264,14 +142,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">1993 Dodge Caravan</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same
@@ -280,14 +150,6 @@ export default async function Cars() {
           {/* --------- */}
           <h3 className="no-mb">2011 VW Golf</h3>
           <p className="!mt-1">2024 - Present</p>
-          <figure className="fullwidth">
-            {/* <Image
-          width={1000}
-          height={500}
-          src="/img/cars/M3.jpg"
-          alt="Exports and Imports to and from Denmark & Norway from 1700 to 1780"
-        /> */}
-          </figure>
           <p>
             You can use this class on a <code>div</code> instead of a{" "}
             <code>figure</code>, with slightly different results but the same

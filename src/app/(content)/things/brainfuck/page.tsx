@@ -11,12 +11,11 @@ type MemoryCell = {
 export default function Brainfuck() {
   const [input, setInput] = useState("");
   const [memory, setMemory] = useState<MemoryCell[]>(
-    Array(MEM_SIZE).fill({ value: 0, active: false })
+    Array(MEM_SIZE).fill({ value: 0, active: false }),
   );
   const [runningInterval, setRunningInterval] = useState<NodeJS.Timeout | null>(
-    null
+    null,
   );
-  const [pointer, setPointer] = useState(0);
 
   const runInterpreter = () => {
     console.log("Running interpreter");
@@ -77,22 +76,22 @@ export default function Brainfuck() {
             required
             placeholder="Enter your brainfuck code"
             autoComplete="brainfuck-input"
-            className="min-w-0 flex-auto rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline-1 -outline-offset-1 outline-gray-300 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-600 sm:text-sm/6 dark:bg-white/5 dark:text-white dark:outline-white/10 dark:focus:outline-indigo-500"
+            className="min-w-0 flex-auto rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline-1 -outline-offset-1 outline-gray-300 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-600 sm:text-sm/6"
             value={input}
             onChange={(e) => setInput(e.target.value)}
           />
           <button
             // type="submit"
-            className="flex-none rounded-md bg-indigo-600 px-3.5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:bg-indigo-500 dark:hover:bg-indigo-400 dark:focus-visible:outline-indigo-500"
+            className="flex-none rounded-md bg-indigo-600 px-3.5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
             onClick={runningInterval ? stopInterpreter : runInterpreter}
           >
             {runningInterval ? "Stop" : "Go"}
           </button>
         </div>
-        <div className="mt-6 flex gap-1">
+        <div className="mt-6 flex gap-1 overflow-x-auto pb-2">
           {memory.map((cell, index) => (
             <div
-              className={`w-2 h-2 ${cell.active ? "bg-blue-500" : ""}`}
+              className={`flex h-8 min-w-8 shrink-0 items-center justify-center px-1 text-xs tabular-nums ${cell.active ? "bg-blue-700 text-white" : "bg-gray-100 text-gray-900"}`}
               key={index}
             >
               {cell.value}
